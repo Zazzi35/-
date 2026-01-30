@@ -1,0 +1,32 @@
+{
+  "2026-01-31": [
+    {
+      "title": "ава",
+      "type": "Мероприятие",
+      "start_time": "09:05",
+      "end_time": "10:25",
+      "description": "ава",
+      "attached_tasks": [
+        0
+      ]
+    }
+  ],
+  "2026-01-30": [
+    {
+      "title": "авыаы",
+      "type": "Мероприятие",
+      "start_time": "09:00",
+      "end_time": "11:19",
+      "description": "",
+      "attached_tasks": []
+    },
+    {
+      "title": "11",
+      "type": "Мероприятие",
+      "start_time": "11:21",
+      "end_time": "12:30",
+      "description": "",
+      "attached_tasks": []
+    }
+  ]
+}
